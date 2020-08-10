@@ -20,7 +20,7 @@ With this project you can:
 What things you need to install the software and how to install them
 
 * [Arduino IDE](https://arduino.cc/) - IDE to compile and upload program.
-* [ESP8266 Configuration](https://dzone.com/articles/programming-the-esp8266-with-the-arduino-ide-in-3) - Configuring ESP8166.
+* [ESP8266 Configuration](https://dzone.com/articles/programming-the-esp8266-with-the-arduino-ide-in-3) - ESP8166 Configuration.
 * [ThingsBoard](https://thingsboard.io/) - ThingsBoard to use as monitoring server.
 
 ### Libraries
